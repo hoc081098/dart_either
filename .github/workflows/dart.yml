@@ -62,7 +62,7 @@ jobs:
           --in=./coverage
           --out=./coverage/lcov.info
 
-      - uses: codecov/codecov-action@v7.1.1
+      - uses: codecov/codecov-action@v7.2.0
         if: ${{ matrix.sdk == 'stable' }}
         with:
           files: ./coverage/lcov.info
